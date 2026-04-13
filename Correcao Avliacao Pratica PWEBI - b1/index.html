@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- Define o tipo de documento como HTML5 -->
+<html lang="pt-BR">
+  <!-- Início do HTML e define o idioma como português do Brasil -->
+
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Define a codificação de caracteres (acentos, símbolos, etc.) -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Faz o site se adaptar a diferentes tamanhos de tela (responsividade) -->
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- Conecta o arquivo CSS externo -->
+
+    <title>Coffee Geek | O Café do Programador</title>
+    <!-- Título que aparece na aba do navegador -->
+  </head>
+
+  <body>
+    <!-- Cabeçalho da página -->
+    <header>
+      <!-- Div para agrupar a logo -->
+      <div class="logo">
+        <h1>☕ Coffee<span>Geek</span></h1>
+        <!-- <span> permite estilizar apenas parte do texto -->
+      </div>
+
+      <!-- Menu de navegação -->
+      <nav>
+        <a href="#home">Início</a>
+        <!-- Link interno -->
+        <a href="#menu">Cardápio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+      <!-- Seção de destaque (hero) -->
+      <section class="hero">
+        <h2>Bem-vindo ao Code & Coffee</h2>
+        <p>Onde cada linha de código ganha vida com uma dose de cafeína.</p>
+      </section>
+
+      <!-- Container dos cards -->
+      <div class="container-cards">
+        <!-- Card 1 -->
+        <article class="card">
+          <img
+            src="https://img.freepik.com/fotos-gratis/liquidos-produtos-croissant-frances-escuras_1172-488.jpg"
+            alt="Café Espresso"
+          />
+          <!-- Imagem com texto alternativo (acessibilidade) -->
+
+          <h3>Espresso Python</h3>
+          <p>Forte, direto e eficiente. A base de todo grande sistema.</p>
+          <span class="preco">R$ 8,50</span>
+          <!-- Preço do produto -->
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <img
+            src="https://images.unsplash.com/photo-1572442388796-11668a67e53d"
+            alt="Cappuccino"
+          />
+          <h3>Cappuccino CSS</h3>
+          <p>Uma mistura suave e cheia de estilo para o seu dia.</p>
+          <span class="preco">R$ 12,00</span>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <img
+            src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd"
+            alt="Iced Coffee"
+          />
+          <h3>Iced JavaScript</h3>
+          <p>Dinâmico e refrescante. Perfeito para rodar em qualquer lugar.</p>
+          <span class="preco">R$ 15,00</span>
+        </article>
+      </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+      <p>&copy; 2026 Coffee Geek - Desenvolvido na ETEC Piraju</p>
+      <!-- &copy; representa o símbolo © -->
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,100 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e1e;
+  color: #fff;
+}
+
+/* HEADER */
+header {
+  background: #fff;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(8px); /* Dá aquele efeito de vidro fosco moderno */
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.85
+  ); /* Um pouco mais de transparência */
+}
+
+/* MENU */
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin-left: 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #0077cc;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* POSTS (AGORA EM COLUNA) */
+.posts {
+  display: flex;
+  flex-direction: column; /* Um abaixo do outro */
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  display: flex; /* IMPORTANTE: imagem + texto lado a lado */
+
+  background: #fff;
+  color: #333;
+
+  border-radius: 10px;
+  overflow: hidden; /* evita imagem sair da borda */
+
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* IMAGEM */
+.card img {
+  width: 300px;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* CONTEÚDO DO TEXTO */
+.conteudo {
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* TÍTULO */
+.conteudo h3 {
+  margin-bottom: 10px;
+}
+
+/* RODAPÉ */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+}
